@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>Arquitectura de computadoras</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+        <header>
+            <div class="imagen";>
+                <img class="image" src="img/imagen1.jpg" alt="Escudo de la Universidad">
+                <img class="image" src="img/imagen2.jpg" alt="Tec N Mx">
+                <img class="image" src="img/imagen3.jpg" alt="Mascota">
+            </div>
+            <h1>Arquitectura de Computadoras</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html" title="Pagina principal">Inicio</a></li>
+                    <li><a href="theme.html" title="Temas de la materia">Temario</a></li>
+                    <li><a href="expo.html" title="Informacion de las exposiciones">Informacion de las exposiciones</a></li>
+                    <li><a href="practice.html" title="Practicas de la materia">Practicas</a></li>
+                    <li><a href="buyPc.html" title="Proyecto">Cotizaciones</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h2>Informacion de lo visto en clase</h2>
+            <h3>1. Arquitecturas de cómputo</h3>
+            <div class="tema1">
+                <p>
+                    Las arquitecturas de cómputo definen cómo se organiza un sistema para procesar información.<br>
+El modelo clásico, basado en von Neumann, usa una sola memoria para instrucciones y datos, procesándolos de forma secuencial con una única unidad de procesamiento.<br><br>
+
+Con el tiempo surgieron las arquitecturas segmentadas o <strong>pipelining</strong>, que dividen el procesamiento en etapas superpuestas.<br>
+Esto mejora la velocidad, ya que varias instrucciones pueden avanzar al mismo tiempo en distintas fases.<br><br>
+
+Más adelante, se desarrollaron las arquitecturas de <strong>multiprocesamiento</strong>, donde varios procesadores trabajan juntos.<br>
+Pueden ser simétricos (todos iguales) o asimétricos (uno controla a los demás), lo que permite ejecutar tareas en paralelo con mayor eficiencia.<br><br>
+
+En el corazón del sistema está la <strong>CPU</strong>, cuyo diseño puede ser CISC (muchas instrucciones complejas) o RISC (instrucciones simples pero eficientes).<br>
+También existen procesadores multinúcleo y otros más especializados para móviles o servidores.<br>
+Sus características clave incluyen la frecuencia, la caché, el número de núcleos e hilos, y el consumo energético.<br><br>
+
+La CPU funciona gracias a componentes como la <strong>ALU</strong> (para operaciones lógicas y aritméticas), la unidad de control (que coordina el trabajo interno), registros rápidos y buses que conectan todo.<br><br>
+
+La memoria también es esencial.<br>
+Se organiza jerárquicamente desde los registros hasta el almacenamiento.<br>
+La RAM es volátil, la ROM no.<br>
+Existen además memorias intermedias como la caché, que acelera el acceso a los datos y mejora el rendimiento.<br><br>
+
+Para interactuar con periféricos, el sistema usa módulos de <strong>entrada/salida (E/S)</strong>.<br>
+Estos pueden ser gestionados directamente por la CPU, mediante interrupciones (más eficientes), o por controladores DMA que acceden a la memoria sin involucrar al procesador.<br>
+En sistemas complejos, hay procesadores dedicados para manejar la E/S.<br><br>
+
+Los <strong>buses</strong> permiten que los datos, direcciones y señales viajen entre componentes.<br>
+Se clasifican en buses de datos, direcciones y control, y se organizan en niveles: internos, del sistema y de expansión.<br><br>
+
+Finalmente, las <strong>interrupciones</strong> son mecanismos que interrumpen el flujo de ejecución para atender eventos importantes, como acciones del usuario o solicitudes del sistema,<br>
+siendo clave para entornos multitarea y de tiempo real.
+
+                </p>
+                <div class="imgTema1">
+                    <img src="img/imagen5.jpg" width="330" height="208" alt="">
+                </div>
+            </div>
+
+            <h3>2. Estructura y funcionamiento de la CPU</h3>
+            <div class="tema1">
+                <p>
+                   La estructura y funcionamiento de la CPU se basan en cómo está organizado internamente el procesador y cómo ejecuta las instrucciones.<br><br>
+
+Primero, la organización del procesador define cómo se conectan y coordinan sus distintos componentes para realizar las tareas de cómputo.<br><br>
+
+Dentro de la CPU, los registros son pequeñas áreas de almacenamiento rápido que facilitan el manejo de datos e instrucciones. Existen varios tipos de registros: los visibles para el usuario, que son accesibles para las operaciones de programación; y los registros de control y estado, que almacenan información esencial sobre el funcionamiento interno de la CPU y el estado de las operaciones.<br><br>
+
+Cada CPU real puede tener diferentes formas de organizar sus registros, adaptándose a sus necesidades específicas y arquitectura.<br><br>
+
+El ciclo básico que sigue la CPU para ejecutar una instrucción se llama ciclo de instrucción. Este consta de tres fases principales: primero, la fase de <b>fetch</b> o búsqueda, donde se obtiene la instrucción desde la memoria; segundo, la fase de <b>decode</b> o decodificación, donde se interpreta qué debe hacer la CPU; y tercero, la fase de <b>execute</b> o ejecución, donde se realiza la operación indicada.<br><br>
+
+Para mejorar el rendimiento, muchas CPUs usan la segmentación de instrucciones o pipelining, que permite superponer estas fases para diferentes instrucciones, logrando que varias estén en proceso al mismo tiempo.<br><br>
+
+Las instrucciones que la CPU puede ejecutar forman un conjunto definido llamado conjunto de instrucciones. Cada instrucción tiene características específicas y funciones que determinan qué operaciones se pueden realizar, desde aritmética hasta control del flujo.<br><br>
+
+Finalmente, el modo de direccionamiento y el formato de las instrucciones definen cómo se especifican los operandos y cómo se estructuran las instrucciones para que la CPU las entienda y ejecute correctamente.<br> 
+                </p>
+                <div class="imgTema1">
+                    <img src="img/imagen6.jpg" width="330" height="208" alt="">
+                </div>
+            </div>
+
+             <h3>3. Selección de componentes para ensamble de equipo de cómputo</h3>
+            <div class="tema1">
+                <p>
+                   La selección de componentes para el ensamblaje de un equipo de cómputo es fundamental para garantizar su correcto funcionamiento y desempeño.<br><br>
+
+Uno de los elementos clave en esta selección es el Chipset, que es un conjunto de circuitos integrados que gestionan la comunicación entre la CPU y los demás componentes del sistema.<br><br>
+
+Dentro del chipset, la Unidad Central de Procesamiento (CPU) es el cerebro del equipo, encargada de ejecutar las instrucciones y procesar los datos.<br><br>
+
+La Central de Bus coordina el flujo de información entre la CPU, la memoria y los dispositivos periféricos.<br><br>
+
+Los Puentes de Entrada-Salida (E/S) facilitan la conexión y comunicación entre el procesador y los dispositivos externos.<br><br>
+
+El Controlador de Interruptores maneja las señales de interrupción que permiten al procesador atender eventos importantes sin necesidad de estar verificando constantemente los dispositivos.<br><br>
+
+El Controlador de Acción Directa a Memoria (DMA) permite la transferencia de datos entre dispositivos y memoria sin necesidad de intervención directa de la CPU, optimizando así el rendimiento.<br><br>
+
+Los Circuitos de Temporización son esenciales para sincronizar todas las operaciones dentro del sistema, asegurando que cada componente funcione en el momento correcto.<br><br>
+
+Los Circuitos de Control regulan el comportamiento general del equipo y supervisan las tareas que se están ejecutando.<br><br>
+
+El Controlador de Video se encarga de gestionar la salida gráfica, permitiendo que el sistema muestre información visual en la pantalla.<br><br>
+
+En cuanto a las aplicaciones, los componentes se seleccionan según el tipo de uso que se dará al equipo.<br><br>
+
+En la sección de Entrada/Salida, se consideran dispositivos y controladores que faciliten la comunicación con el usuario y otros sistemas.<br><br>
+
+Para el Almacenamiento, se eligen dispositivos que proporcionen la capacidad y velocidad necesarias para guardar y acceder a la información.<br><br>
+
+Las Fuentes de Almacenamiento pueden incluir discos duros, unidades de estado sólido, o medios externos.<br><br>
+
+Finalmente, se evalúan los Ambientes de Servicio donde el equipo funcionará.<br><br>
+
+Para Negocios, se priorizan componentes que favorezcan la eficiencia y la multitarea.<br><br>
+
+En el Campo Eléctrico, es importante considerar la estabilidad y protección contra interferencias o fluctuaciones eléctricas.<br><br>
+
+En la Industria, los equipos deben ser robustos y capaces de operar en condiciones exigentes, por lo que se seleccionan componentes resistentes y confiables.<br>
+                </p>
+                <div class="imgTema1">
+                    <img src="img/imagen7.jpg" width="330" height="208" alt="">
+                </div>
+            </div>
+
+            <h3>4. Procesamiento paralelos</h3>
+            <div class="tema1">
+                <p>
+                    El procesamiento paralelo es una técnica que permite realizar varias operaciones al mismo tiempo, dividiendo tareas complejas en partes más pequeñas que se ejecutan simultáneamente.<br><br>
+
+Los aspectos básicos de la computación paralela incluyen la coordinación entre múltiples procesadores para mejorar la velocidad y eficiencia de ejecución.<br><br>
+
+Existen varios tipos de computación paralela, que se pueden clasificar según la arquitectura y el manejo de la memoria.<br><br>
+
+En la clasificación se consideran desde arquitecturas secuenciales tradicionales, que procesan instrucciones en orden, hasta arquitecturas más complejas diseñadas para manejar múltiples tareas en paralelo.<br><br>
+
+La organización del espacio de direcciones de memoria es fundamental, ya que determina cómo los procesadores acceden a los datos y se comunican entre sí.<br><br>
+
+Los sistemas de memoria compartida permiten que varios procesadores accedan a una misma memoria física, lo que facilita la comunicación directa y la sincronización entre ellos.<br><br>
+
+Dentro de esta categoría, existen redes de medio compartido, donde todos los procesadores utilizan un único canal o bus para acceder a la memoria, y redes conmutadas, que emplean canales dedicados para mejorar el acceso y reducir conflictos.<br><br>
+
+Por otro lado, los sistemas de memoria distribuida asignan memoria local a cada procesador, y la comunicación entre ellos se realiza mediante una red de interconexión. Este modelo es común en grandes sistemas y supercomputadoras.<br><br>
+
+Para comprender mejor estas arquitecturas y su funcionamiento, se estudian casos prácticos donde se aplican diferentes técnicas de procesamiento paralelo en áreas como la simulación científica, procesamiento de datos masivos y computación de alto rendimiento.<br>
+                </p>
+                <div class="imgTema1">
+                    <img src="img/imagen8.jpg" width="330" height="208" alt="">
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Por Jorge Andres de Leon Tobias <br> 
+               Alumno de 4to Semestre de Ingenieria en Sistemas Computacionales del Instituto Tecnologico Nacional de Mexico Campus Saltillo <br>
+                <br>
+               Contacto Tel. 844 297 1301 - Correo L24050101@saltillo.tecnm.mx 
+            </p>
+        </footer>
+
+
+    </body>
+</html>
